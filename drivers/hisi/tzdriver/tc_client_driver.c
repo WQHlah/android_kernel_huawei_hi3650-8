@@ -1971,9 +1971,6 @@ find_service:
 		goto error;
 	}
 
-	dump_hash(dev_file->pkg_name, hash_buf);
-	spoof_hash(dev_file->pkg_name, hash_buf);
-
 	/* use the lock to make sure the TA sessions cannot be concurrency opened */
 	mutex_lock(&g_operate_session_lock);
 
